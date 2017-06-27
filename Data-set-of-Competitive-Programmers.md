@@ -18,11 +18,3 @@ Specifications of the processed images:
 | ADJA | Tourist | Petr | Tun 
 |:----:|:-----:|:----:|:----:|
 | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/ADJA.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/tourist.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/Petr.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/tun.jpg) 
-
-**Preprocessed Images: **
-
-| ADJA | Tourist | Petr | Tun 
-|:----:|:-----:|:----:|:----:|
-| ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/preprocessed/ADJA.png) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/preprocessed/tourist.png) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/preprocessed/Petr.png) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/preprocessed/tun.png) 
-
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
