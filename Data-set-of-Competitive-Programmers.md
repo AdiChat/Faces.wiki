@@ -4,6 +4,13 @@ Download the entire raw data set of Competitive Programmer faces: [here](https:/
 
 Download the entire processed data set of Competitive Programmer faces: [here](https://github.com/AdiChat/Face/tree/master/Data/Competitive%20coder/preprocessed)
 
+**Sample Images:**
+
+| ADJA | Tourist | Petr | Tun 
+|:----:|:-----:|:----:|:----:|
+| ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/ADJA.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/tourist.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/Petr.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/tun.jpg) 
+
+
 The images have been scraped from **CodeForces**'s profile pages of the top performers.
 
 **Note**: The default profile images have been filered out.
@@ -13,8 +20,3 @@ Specifications of the processed images:
 * Image format: `png`            
 * Image colour: `gray`    
 
-**Sample Images:**
-
-| ADJA | Tourist | Petr | Tun 
-|:----:|:-----:|:----:|:----:|
-| ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/ADJA.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/tourist.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/Petr.jpg) | ![face](https://github.com/AdiChat/Face/blob/master/Data/Competitive%20coder/raw/tun.jpg) 
